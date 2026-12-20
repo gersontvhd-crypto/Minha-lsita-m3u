@@ -227,6 +227,11 @@ https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/chunklist_b1
 https://stream.zeno.fm/xuh02vfzurhvv?utm_source=chatgpt.com
 #EXTINF:-114 tvg-logo="https://img.radios.com.br/radio/lg/radio191336_1769439189.png" tvg-id="Canal1",Jangadeiro FM Sobral
 https://www.radios.com.br/play/playlist/191336/listen-radio.m3u
+#EXTINF:-115 tvg-logo="https://fmclubeteresina.com.br/wp-content/uploads/2026/01/LOGO-CLUBE-FM-450X120-e1769741886525.jpg" tvg-id="Canal1",Clube FM Teresina HD
+https://srv6.zcast.com.br/azcastwebtv/azcastwebtv/playlist.m3u8
+#EXTINF:-116 tvg-logo="https://thumb-wikimedia-org.translate.goog/wikipedia/commons/thumb/1/13/TVR_logo_2022.svg/330px-TVR_logo_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail&_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc" tvg-id="Canal1",TVR Sport HD
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/chunklist_b1350000.m3u8
+
 
 
 
