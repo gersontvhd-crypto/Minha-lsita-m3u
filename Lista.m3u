@@ -231,6 +231,8 @@ https://www.radios.com.br/play/playlist/191336/listen-radio.m3u
 https://srv6.zcast.com.br/azcastwebtv/azcastwebtv/playlist.m3u8
 #EXTINF:-116 tvg-logo="https://thumb-wikimedia-org.translate.goog/wikipedia/commons/thumb/1/13/TVR_logo_2022.svg/330px-TVR_logo_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail&_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc" tvg-id="Canal1",TVR Sport HD
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/chunklist_b1350000.m3u8
+#EXTINF:-117 tvg-logo="https://platform-upload.cdn-brlogic.com/3477/logo/3205da99b401dcbc66174f2bdd6d6c04.jpg" tvg-id="Canal1",Rádio Super
+https://servidor32.brlogic.com:8200/live
 
 
 
