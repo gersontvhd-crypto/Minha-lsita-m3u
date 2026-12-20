@@ -223,5 +223,11 @@ http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
 https://tv02.zas.media:1936/masper/masper/chunklist_w43052437.m3u8
 #EXTINF:-112 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/TVR_Cultural_Logo_2022.svg/500px-TVR_Cultural_Logo_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="Canal1",TVR Cultural HD
 https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/chunklist_b1300000.m3u8
+#EXTINF:-113 tvg-logo="https://img.radios.com.br/radio/lg/radio13520_1775763209.jpg" tvg-id="Canal1",Jangadeiro FM Fortaleza
+https://stream.zeno.fm/xuh02vfzurhvv?utm_source=chatgpt.com
+#EXTINF:-114 tvg-logo="https://img.radios.com.br/radio/lg/radio191336_1769439189.png" tvg-id="Canal1",Jangadeiro FM Sobral
+https://www.radios.com.br/play/playlist/191336/listen-radio.m3u
+
+
 
 
